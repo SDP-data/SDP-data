@@ -2,9 +2,9 @@
 
 Electrical Engineer | Data Scientist | MSc in Data Science & Machine Learning (c)
 
-I combine engineering, technical leadership and data-driven problem solving to develop practical solutions using Data Science, Machine Learning and AI.
+I combine engineering, technical leadership and data-driven problem solving to develop practical solutions using Data Science, Machine Learning and Artificial Intelligence.
 
-Currently working in engineering and construction projects while expanding my expertise in:
+Currently working in engineering and construction projects with a strong focus on:
 - Data Science
 - Machine Learning
 - Artificial Intelligence
@@ -49,7 +49,23 @@ Main topics:
 - Performance Metrics
 
 🔗 Repository:
-https://github.com/SDP-data/SDP-data-Proyecto_ML_Final_Diaz
+https://github.com/SDP-data/HYROX-performance-prediction-ML
+
+---
+
+### Nike Sales Dashboard — Power BI
+Interactive Power BI dashboard focused on analyzing Nike sales performance, regional trends and product insights.
+
+Main topics:
+- Business Intelligence
+- Dashboard Design
+- DAX Measures
+- Data Modeling
+- KPI Analysis
+- Data Visualization
+
+🔗 Repository:
+https://github.com/SDP-data/NIKE-sales-dashboard-PowerBI
 
 ---
 
@@ -57,7 +73,7 @@ https://github.com/SDP-data/SDP-data-Proyecto_ML_Final_Diaz
 Introductory Data Science project including statistical analysis, data visualization and technical reporting.
 
 🔗 Repository:
-https://github.com/SDP-data/IntroCD_LAB1_2026
+https://github.com/SDP-data/Intro-CD-lab-1-2026
 
 ---
 
