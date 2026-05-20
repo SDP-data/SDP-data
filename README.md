@@ -1,6 +1,6 @@
 # Sebastián Díaz
 
-Electrical Engineer | Data Scientist | MSc in Data Science & Machine Learning
+Electrical Engineer | Data Scientist | MSc in Data Science & Machine Learning (c)
 
 I combine engineering, technical leadership and data-driven problem solving to develop practical solutions using Data Science, Machine Learning and AI.
 
