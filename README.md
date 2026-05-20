@@ -7,6 +7,8 @@ I combine engineering, technical leadership and data-driven problem solving to d
 Currently working in engineering and construction projects with a strong focus on:
 - Data Science
 - Machine Learning
+- Deep Learning
+- Natural Language Processing (NLP)
 - Artificial Intelligence
 - Business Intelligence
 - Data Visualization
@@ -23,15 +25,18 @@ Currently working in engineering and construction projects with a strong focus o
 - Jupyter Notebook
 - Google Colab
 
-### Libraries
+### Libraries & Frameworks
 - pandas
 - NumPy
 - scikit-learn
 - XGBoost
+- PyTorch
 - Matplotlib
 - Seaborn
 - SHAP
 - Plotly
+- NLTK
+- spaCy
 
 ---
 
@@ -50,6 +55,23 @@ Main topics:
 
 🔗 Repository:
 https://github.com/SDP-data/HYROX-performance-prediction-ML
+
+---
+
+### NLP Sentiment Analysis — Deep Learning
+Deep Learning and NLP project focused on binary sentiment classification using Amazon product reviews and neural networks implemented with PyTorch.
+
+Main topics:
+- Natural Language Processing (NLP)
+- Deep Learning
+- TF-IDF Vectorization
+- PyTorch
+- Text Classification
+- Neural Networks
+- Sentiment Analysis
+
+🔗 Repository:
+https://github.com/SDP-data/nlp-sentiment-analysis-deep-learning
 
 ---
 
