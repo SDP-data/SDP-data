@@ -39,6 +39,7 @@ Currently working in engineering and construction projects while expanding my ex
 * scikit-learn
 * TensorFlow
 * Keras
+* PyTorch
 * SQLAlchemy
 * Plotly
 * Matplotlib
@@ -81,6 +82,25 @@ Main topics:
 
 🔗 Repository:
 https://github.com/SDP-data/AI-job-matcher
+
+---
+
+### PyTorch Image Classification — Deep Learning & Computer Vision
+
+Image classification project using PyTorch and a Convolutional Neural Network (CNN) trained on the CIFAR-10 dataset.
+
+Main topics:
+
+* PyTorch
+* Deep Learning
+* Computer Vision
+* CNNs
+* CUDA
+* Training Loop
+* Model Evaluation
+
+🔗 Repository:
+https://github.com/SDP-data/Pytorch-image-classification
 
 ---
 
@@ -148,7 +168,6 @@ https://github.com/SDP-data/NIKE-sales-dashboard-PowerBI
 
 ## Currently Learning
 
-* PyTorch
 * Computer Vision
 * YOLO
 * AWS
