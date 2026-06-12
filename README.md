@@ -12,7 +12,8 @@ Currently working in engineering and construction projects while expanding my ex
 * Natural Language Processing (NLP)
 * Artificial Intelligence
 * AI Applications & Automation
-* Business Intelligence
+* Backend Development
+* Computer Vision
 * Data Visualization
 
 ---
@@ -25,6 +26,7 @@ Currently working in engineering and construction projects while expanding my ex
 * SQL
 * Power BI
 * FastAPI
+* PostgreSQL
 * Docker
 * Git & GitHub
 * Jupyter Notebook
@@ -37,6 +39,7 @@ Currently working in engineering and construction projects while expanding my ex
 * scikit-learn
 * TensorFlow
 * Keras
+* SQLAlchemy
 * Plotly
 * Matplotlib
 * Seaborn
@@ -47,7 +50,12 @@ Currently working in engineering and construction projects while expanding my ex
 
 * REST APIs
 * FastAPI
+* PostgreSQL
+* SQLAlchemy
 * Docker
+* Docker Compose
+* GitHub Actions
+* CI/CD
 * Render
 * Virtual Environments (venv)
 
@@ -55,19 +63,21 @@ Currently working in engineering and construction projects while expanding my ex
 
 ## Featured Projects
 
-### AI Job Matcher — FastAPI, Docker & AI Integration
+### AI Job Matcher v2 — FastAPI, PostgreSQL & CI/CD
 
-AI-powered application designed to evaluate compatibility between candidates and job opportunities.
+AI-powered application designed to evaluate compatibility between candidates and job opportunities by extracting skills, calculating match scores and storing results in PostgreSQL.
 
 Main topics:
 
 * REST APIs
 * FastAPI
+* PostgreSQL
+* SQLAlchemy
 * Docker
-* Cloud Deployment
+* Docker Compose
+* GitHub Actions
+* CI/CD
 * AI Applications
-* GitHub
-* Render
 
 🔗 Repository:
 https://github.com/SDP-data/AI-job-matcher
@@ -136,13 +146,18 @@ https://github.com/SDP-data/NIKE-sales-dashboard-PowerBI
 
 ---
 
+## Currently Learning
+
+* PyTorch
+* Computer Vision
+* YOLO
+* AWS
+* MLOps Fundamentals
+
+---
+
 ## Connect with me
 
 ### LinkedIn
 
-https://www.linkedin.com/in/sebastian-diaz-data
-
-### GitHub
-
-https://github.com/SDP-data
-
+https://www.linkedin.com/in/sebastian-diaz-data/
