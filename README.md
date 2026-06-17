@@ -1,8 +1,8 @@
 # Sebastián Díaz
 
-Electrical Engineer | Data Scientist | ML & AI Engineer | MSc in Data Science & Machine Learning (c)
+Electrical Engineer | Data Scientist | AI & ML Engineer | MSc in Data Science & Machine Learning (c)
 
-I combine engineering, technical leadership and data-driven problem solving to develop practical solutions using Data Science, Machine Learning and Artificial Intelligence.
+I combine engineering, technical leadership and data-driven problem solving to develop practical solutions using Data Science, Machine Learning, Artificial Intelligence and Cloud Technologies.
 
 Currently working in engineering and construction projects while expanding my expertise in:
 
@@ -14,6 +14,7 @@ Currently working in engineering and construction projects while expanding my ex
 * AI Applications & Automation
 * Backend Development
 * Computer Vision
+* Cloud Computing
 * Data Visualization
 
 ---
@@ -28,6 +29,7 @@ Currently working in engineering and construction projects while expanding my ex
 * FastAPI
 * PostgreSQL
 * Docker
+* AWS EC2
 * Git & GitHub
 * Jupyter Notebook
 * Google Colab
@@ -55,6 +57,9 @@ Currently working in engineering and construction projects while expanding my ex
 * SQLAlchemy
 * Docker
 * Docker Compose
+* AWS EC2
+* Linux
+* Cloud Deployment
 * GitHub Actions
 * CI/CD
 * Render
@@ -64,24 +69,40 @@ Currently working in engineering and construction projects while expanding my ex
 
 ## Featured Projects
 
-### AI Job Matcher v2 — FastAPI, PostgreSQL & CI/CD
+### AWS FastAPI Deployment — Cloud & Backend Development
 
-AI-powered application designed to evaluate compatibility between candidates and job opportunities by extracting skills, calculating match scores and storing results in PostgreSQL.
+Deployed a FastAPI application on AWS EC2 using Docker and Ubuntu Linux.
 
 Main topics:
 
-* REST APIs
-* FastAPI
-* PostgreSQL
-* SQLAlchemy
+* AWS EC2
 * Docker
-* Docker Compose
-* GitHub Actions
-* CI/CD
-* AI Applications
+* FastAPI
+* REST APIs
+* Linux
+* Cloud Deployment
+* Infrastructure Setup
 
 🔗 Repository:
-https://github.com/SDP-data/AI-job-matcher
+https://github.com/SDP-data/AWS-FastAPI-Deployment
+
+---
+
+### YOLO Object Detection — Computer Vision
+
+Computer Vision project using YOLOv8 for object detection and image inference.
+
+Main topics:
+
+* YOLOv8
+* Computer Vision
+* Object Detection
+* Deep Learning
+* Python
+* Google Colab
+
+🔗 Repository:
+https://github.com/SDP-data/YOLO-object-detection
 
 ---
 
@@ -101,6 +122,27 @@ Main topics:
 
 🔗 Repository:
 https://github.com/SDP-data/Pytorch-image-classification
+
+---
+
+### AI Job Matcher v2 — FastAPI, PostgreSQL & CI/CD
+
+AI-powered application designed to evaluate compatibility between candidates and job opportunities by extracting skills, calculating match scores and storing results in PostgreSQL.
+
+Main topics:
+
+* REST APIs
+* FastAPI
+* PostgreSQL
+* SQLAlchemy
+* Docker
+* Docker Compose
+* GitHub Actions
+* CI/CD
+* AI Applications
+
+🔗 Repository:
+https://github.com/SDP-data/AI-job-matcher
 
 ---
 
@@ -136,7 +178,7 @@ Main topics:
 * Data Visualization
 
 🔗 Repository:
-https://github.com/SDP-data/HYROX-performance-prediction-ML
+https://github.com/SDP-data/Proyecto_ML_Parte1_Diaz
 
 ---
 
@@ -168,10 +210,11 @@ https://github.com/SDP-data/NIKE-sales-dashboard-PowerBI
 
 ## Currently Learning
 
-* Computer Vision
-* YOLO
-* AWS
-* MLOps Fundamentals
+* Advanced Computer Vision
+* MLOps
+* Cloud Architecture (AWS & GCP)
+* LLM Engineering
+* AI Systems & Applications
 
 ---
 
